@@ -1,0 +1,434 @@
+[
+    {
+        "timestamp": "2025-07-29T21:02:22.851845",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 1"
+    },
+    {
+        "timestamp": "2025-07-29T21:02:22.874116",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 1"
+    },
+    {
+        "timestamp": "2025-07-29T21:03:45.209861",
+        "username": "admin",
+        "action_type": "add",
+        "target": "я тут",
+        "details": "Добавлена новая запись"
+    },
+    {
+        "timestamp": "2025-07-29T21:04:48.933628",
+        "username": "admin",
+        "action_type": "add",
+        "target": "яыыы",
+        "details": "Добавлена новая запись"
+    },
+    {
+        "timestamp": "2025-07-30T14:40:27.167545",
+        "username": "admin",
+        "action_type": "add",
+        "target": "zxc",
+        "details": "Добавлена новая запись"
+    },
+    {
+        "timestamp": "2025-07-30T14:44:24.693022",
+        "username": "admin",
+        "action_type": "edit",
+        "target": "1123123",
+        "details": "Изменение записи",
+        "old_value": "qweqewq",
+        "new_value": "qweqewq"
+    },
+    {
+        "timestamp": "2025-07-30T14:44:34.202551",
+        "username": "admin",
+        "action_type": "edit",
+        "target": "1123123",
+        "details": "Изменение записи",
+        "old_value": "qweqewq",
+        "new_value": "qweqewq"
+    },
+    {
+        "timestamp": "2025-07-30T14:45:34.397811",
+        "username": "admin",
+        "action_type": "edit",
+        "target": "1123123",
+        "details": "Изменение записи",
+        "old_value": "qweqewq",
+        "new_value": "qweqewq"
+    },
+    {
+        "timestamp": "2025-12-06T16:27:38.968452",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "1123123",
+        "details": "Удалена запись из базы знаний"
+    },
+    {
+        "timestamp": "2025-12-06T17:54:28.679385",
+        "username": "admin",
+        "action_type": "add",
+        "target": "расчетный лист",
+        "details": "Добавлена новая запись в теме 'Без темы' с файлом"
+    },
+    {
+        "timestamp": "2025-12-06T18:21:32.922153",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 1"
+    },
+    {
+        "timestamp": "2025-12-06T18:21:32.958467",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 1"
+    },
+    {
+        "timestamp": "2026-01-26T01:24:54.651415",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 1"
+    },
+    {
+        "timestamp": "2026-01-26T01:24:54.652313",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 1"
+    },
+    {
+        "timestamp": "2026-02-08T16:44:42.263847",
+        "username": "admin",
+        "action_type": "add",
+        "target": "задание для детей",
+        "details": "Добавлена новая запись в теме 'Без темы'",
+        "entry_id": null
+    },
+    {
+        "timestamp": "2026-02-10T21:51:48.961101",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "задание для детей",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "timestamp": "2026-02-10T21:51:59.997996",
+        "username": "admin",
+        "action_type": "add",
+        "target": "asd",
+        "details": "Добавлена новая запись в теме 'Без темы'",
+        "entry_id": null
+    },
+    {
+        "id": "1770745275.067688",
+        "timestamp": "2026-02-10T22:41:15.067693",
+        "username": "admin",
+        "action_type": "backup_create",
+        "target": "backups\\backup_20260210_224115.zip",
+        "details": "Создание резервной копии",
+        "entry_id": null,
+        "backup_id": null
+    },
+    {
+        "id": "1770745288.451376",
+        "timestamp": "2026-02-10T22:41:28.451381",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "asd",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749785.20666",
+        "timestamp": "2026-02-10T23:56:25.206666",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "ФГОС НОО",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749787.220707",
+        "timestamp": "2026-02-10T23:56:27.220714",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "расчетный лист",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749787.730428",
+        "timestamp": "2026-02-10T23:56:27.730433",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "zxc",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749789.796475",
+        "timestamp": "2026-02-10T23:56:29.796480",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "яыыы",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749790.375614",
+        "timestamp": "2026-02-10T23:56:30.375622",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "я тут",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749790.922748",
+        "timestamp": "2026-02-10T23:56:30.922756",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "ФГОС НОО",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749792.849064",
+        "timestamp": "2026-02-10T23:56:32.849069",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "Скачать PDF",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749797.478136",
+        "timestamp": "2026-02-10T23:56:37.478142",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "проверка генерации",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749801.308745",
+        "timestamp": "2026-02-10T23:56:41.308749",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "Федеральный закон от 19.12.2023 № 618-ФЗ «О внесении изменений в Федеральный закон «Об образовании в Российской Федерации»",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749803.724727",
+        "timestamp": "2026-02-10T23:56:43.724732",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "фывфыв1111",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749804.821425",
+        "timestamp": "2026-02-10T23:56:44.821431",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "asdasdddddd",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749805.563745",
+        "timestamp": "2026-02-10T23:56:45.563750",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "asdasd",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749807.338034",
+        "timestamp": "2026-02-10T23:56:47.338040",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "фывфвыфвыфв",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749807.917639",
+        "timestamp": "2026-02-10T23:56:47.917646",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "п1",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749808.481628",
+        "timestamp": "2026-02-10T23:56:48.481632",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "ghjfthrf2",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749809.1851",
+        "timestamp": "2026-02-10T23:56:49.185104",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "проверка 1",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749810.697599",
+        "timestamp": "2026-02-10T23:56:50.697605",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "sdfsdf",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749811.465597",
+        "timestamp": "2026-02-10T23:56:51.465601",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "asdadsasdad",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749812.134929",
+        "timestamp": "2026-02-10T23:56:52.134936",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "1123123",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749813.032125",
+        "timestamp": "2026-02-10T23:56:53.032129",
+        "username": "admin",
+        "action_type": "delete",
+        "target": "Пример записи",
+        "details": "Удалена запись из базы знаний",
+        "entry_id": null,
+        "backup_id": null,
+        "old_value": null,
+        "new_value": null
+    },
+    {
+        "id": "1770749855.525217",
+        "timestamp": "2026-02-10T23:57:35.525222",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 0",
+        "entry_id": null,
+        "backup_id": null
+    },
+    {
+        "id": "1770749861.921186",
+        "timestamp": "2026-02-10T23:57:41.921191",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 0",
+        "entry_id": null,
+        "backup_id": null
+    },
+    {
+        "id": "1770749872.018268",
+        "timestamp": "2026-02-10T23:57:52.018277",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 0",
+        "entry_id": null,
+        "backup_id": null
+    },
+    {
+        "id": "1770749872.020144",
+        "timestamp": "2026-02-10T23:57:52.020150",
+        "username": "system",
+        "action_type": "sync",
+        "target": "edsoo.ru",
+        "details": "Добавлено: 0, Обновлено: 0",
+        "entry_id": null,
+        "backup_id": null
+    }
+]
