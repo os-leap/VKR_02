@@ -1,0 +1,74 @@
+Documents scraped from https://edsoo.ru/normativnye-dokumenty/
+Scraped on: 2026-02-10 19:13:01.933783
+--------------------------------------------------
+
+Document 1:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2024/05/0001202312190026.pdf
+------------------------------
+Saved as: edsoo_documents/0001202312190026_1.pdf
+
+Document 2:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2025/07/metodicheskie-rekomendaczii-po-organizaczii-proczessa-obucheniya-v-pervom-klasse-v-adaptaczionnyj-periodsentyabr-oktyabr.pdf
+------------------------------
+Saved as: edsoo_documents/metodicheskie-rekomendaczii-po-organizaczii-proczessa-obucheniya-v-pervom-klasse-v-adaptaczionnyj-periodsentyabr-oktyabr_1.pdf
+
+Document 3:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2025/07/rekomendaczii_po_ispolzovaniyu_rezultatov_oczenochnyh_proczedur.pdf
+------------------------------
+Saved as: edsoo_documents/rekomendaczii_po_ispolzovaniyu_rezultatov_oczenochnyh_proczedur_1.pdf
+
+Document 4:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2023/08/Приказ-№286-от-31.05.2021-ФГОС_НОО.pdf
+------------------------------
+Saved as: edsoo_documents/Приказ-286-от-31.05.2021-ФГОС_НОО_1.pdf
+
+Document 5:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2023/08/Приказ-№569-от-18.07.2022.pdf
+------------------------------
+Saved as: edsoo_documents/Приказ-569-от-18.07.2022_1.pdf
+
+Document 6:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2023/08/Приказ-№-287-от-31.05.2021-ФГОС_ООО.pdf
+------------------------------
+Saved as: edsoo_documents/Приказ--287-от-31.05.2021-ФГОС_ООО_1.pdf
+
+Document 7:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2023/08/Приказ-№568-от-18.07.2022.pdf
+------------------------------
+Saved as: edsoo_documents/Приказ-568-от-18.07.2022_1.pdf
+
+Document 8:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2023/08/Приказ-№-413-от-17.05.2012-ФГОС_СОО.pdf
+------------------------------
+Saved as: edsoo_documents/Приказ--413-от-17.05.2012-ФГОС_СОО_1.pdf
+
+Document 9:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2023/08/Приказ-№-732-от-12.08.2022.pdf
+------------------------------
+Saved as: edsoo_documents/Приказ--732-от-12.08.2022_1.pdf
+
+Document 10:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2024/03/prikaz-ministerstva-prosveshheniya-rossijskoj-federaczii-№-31-ot-22.01.2024.pdf
+------------------------------
+Saved as: edsoo_documents/prikaz-ministerstva-prosveshheniya-rossijskoj-federaczii--31-ot-22.01.2024_1.pdf
+
+Document 11:
+Title: Скачать PDF
+URL: https://edsoo.ru/wp-content/uploads/2024/03/prikaz-ministerstva-prosveshheniya-rossijskoj-federaczii-№-110-ot-19.02.2024.pdf
+------------------------------
+Saved as: edsoo_documents/prikaz-ministerstva-prosveshheniya-rossijskoj-federaczii--110-ot-19.02.2024_1.pdf
+
+Document 12:
+Title: Скачать PDF
+URL: https://static.edsoo.ru/projects/upload/FOP_NOO.pdf
+------------------------------
